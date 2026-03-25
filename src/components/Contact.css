@@ -1,0 +1,82 @@
+.contact-section {
+  background-color: #050505;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 80px;
+  align-items: center;
+}
+
+.contact-info-title {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  margin-top: 20px;
+  line-height: 1;
+}
+
+.contact-info-title span {
+  color: var(--primary-color);
+}
+
+.contact-desc {
+  color: var(--text-gray);
+  margin-top: 30px;
+  font-size: 1.2rem;
+  max-width: 500px;
+}
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.contact-method {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact-icon-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+}
+
+.contact-method-label {
+  font-size: 0.7rem;
+  color: var(--text-gray);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.contact-method-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.contact-btn {
+  padding: 20px 40px;
+  align-self: flex-start;
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-copyright {
+  margin-top: 100px;
+  padding: 40px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}

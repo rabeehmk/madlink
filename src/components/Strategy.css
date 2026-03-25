@@ -1,0 +1,42 @@
+.strategy-section {
+  background-color: #050505;
+}
+
+.strategy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 80px;
+  margin-top: 60px;
+}
+
+.strategy-item h3 {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  color: var(--primary-color);
+  letter-spacing: 0.1em;
+}
+
+.strategy-list {
+  list-style: none;
+}
+
+.strategy-list li {
+  margin-bottom: 15px;
+  padding-left: 20px;
+  border-left: 2px solid var(--primary-color);
+  color: var(--text-gray);
+  font-size: 1.1rem;
+}
+
+.personality-text {
+  color: var(--text-gray);
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .strategy-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
